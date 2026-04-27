@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menna Omar | Game Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="nav-content">
+            <a href="#hero" class="logo">MO.</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="hero" class="section">
+        <div class="hero-content fade-in">
+            <h1>Hi, I'm <span class="highlight">Menna Omar</span></h1>
+            <h2>CS Student & Game Developer</h2>
+            <p>Creating engaging, meaningful gaming experiences.</p>
+            <a href="#projects" class="btn primary-btn">View My Work</a>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <div class="container fade-in">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="profile-img-container">
+                    <!-- You can upload and replace 'assets/profile.jpg' with your actual profile picture -->
+                    <img src="assets/profile.jpg" alt="Menna Omar" class="profile-img" onerror="this.src='https://via.placeholder.com/300x300/1a1025/9d4edd?text=Profile+Image'">
+                </div>
+                <div class="about-text">
+                    <p>A Computer Science student with a growing passion for game development and interactive design. I enjoy building small projects, exploring how games work, and improving my programming and problem-solving skills.</p>
+                    <p>My goal is to keep learning and create engaging, meaningful gaming experiences.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container fade-in">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <a href="https://mennaomar100.itch.io/dodgeballbut-cooler" target="_blank" class="project-card">
+                    <div class="project-img-wrapper">
+                        <!-- You can upload and replace 'assets/dodgeball.png' with your actual project image -->
+                        <img src="assets/dodgeball.jpg" alt="DodgeBall (but cooler)" class="project-img" onerror="this.src='https://via.placeholder.com/400x200/1a1025/9d4edd?text=DodgeBall'">
+                    </div>
+                    <div class="project-info">
+                        <h3>DodgeBall (but cooler)</h3>
+                        <p>With speed and wits, Dodge if you can!</p>
+                        <span class="project-link">Play on itch.io <i class="fas fa-external-link-alt"></i></span>
+                    </div>
+                </a>
+
+                <a href="https://mennaomar100.itch.io/tic-tac-toe-multiplayer" target="_blank" class="project-card">
+                    <div class="project-img-wrapper">
+                        <!-- You can upload and replace 'assets/tictactoe.png' with your actual project image -->
+                        <img src="assets/tictactoe.png" alt="Tic Tac Toe" class="project-img" onerror="this.src='https://via.placeholder.com/400x200/1a1025/9d4edd?text=Tic+Tac+Toe'">
+                    </div>
+                    <div class="project-info">
+                        <h3>Tic Tac Toe</h3>
+                        <p>Cozy multiplayer Tic Tac Toe to play with friends</p>
+                        <span class="project-link">Play on itch.io <i class="fas fa-external-link-alt"></i></span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container fade-in">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="contact-content">
+                <p>Let's connect! Feel free to reach out or check out my profiles.</p>
+                
+                <div class="contact-buttons">
+                    <button id="copyEmailBtn" class="btn secondary-btn">
+                        <i class="fas fa-envelope"></i> <span id="emailText">mennaomar100@gmail.com</span>
+                        <span class="tooltip">Copy</span>
+                    </button>
+                    
+                    <a href="https://mennaomar100.itch.io/" target="_blank" class="btn secondary-btn">
+                        <i class="fab fa-itch-io"></i> itch.io
+                    </a>
+                    
+                    <a href="https://www.linkedin.com/in/menna-omar-04202a3b2/" target="_blank" class="btn secondary-btn">
+                        <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Menna Omar. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
